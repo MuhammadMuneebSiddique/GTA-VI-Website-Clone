@@ -157,7 +157,7 @@ export const Section03 = () => {
             scrollTrigger:{
                 trigger:videoRef.current,
                 scroller:"body",
-                markers:true,
+                // markers:true,
                 start:"0% 0%",
                 end:"100% 0%",
                 scrub:2,
@@ -221,7 +221,7 @@ export const Section04 = () => {
         const videoTimeLine = gsap.timeline({
             scrollTrigger:{
                 trigger:videoRef.current,
-                markers:true,
+                // markers:true,
                 start:"0% 0%",
                 end:"100% 0%",
                 scrub:1.5,
@@ -292,7 +292,7 @@ export const Section05 = () => {
             scrollTrigger:{
                 trigger:videoRef.current,
                 scroller:"body",
-                markers:true,
+                // markers:true,
                 start:"0% 0%",
                 end:"100% 0%",
                 scrub:2,
@@ -361,7 +361,7 @@ export const Section06 = () => {
         const videoTimeLine = gsap.timeline({
             scrollTrigger:{
                 trigger:".section-06",
-                markers:true,
+                // markers:true,
                 start:"0% 0%",
                 end:"100% 0%",
                 pin:true,
