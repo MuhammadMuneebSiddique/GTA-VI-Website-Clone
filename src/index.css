@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+@font-face {
+    font-family: font-1;
+    src: url("Fonts/7c47f8730b74dd15-s.p.woff");
+}
+
+@font-face {
+    font-family: font-2;
+    src: url("Fonts/1927f68609cd9595-s.p.woff");
+}
+
+@theme{
+    --font-font_1: font-1;
+    --font-font_2: font-2;
+    --breakpoint-mobile: 470px;
+    --color-primary: #FFB0C4;
+    --color-bg: #1A1725;
+}
+
+@utility flex-center{
+    @apply flex justify-center items-center
+}
+
+html,body{
+    background-color: #000;
+}
+
+.masked-img{
+    mask-image: Url("Images/VIstack.bc737d6e.svg");
+    -webkit-mask-position-x: 50%;
+    -webkit-mask-position-y: 30%;
+    mask-repeat: no-repeat;
+    mask-size: 5500%;
+}
+
+.gta-date h2{
+    background-clip: text;
+    -webkit-background-clip: text;
+    color:transparent;
+    background-image: radial-gradient(circle at 50% -30vh, #ffd687 0, #fc5243 50vh, #9d2f6a 90vh, rgba(32, 31, 66, 0) 150vh);
+}
+
+.section-01, .section-02, .bgTrans-2, .bgTrans, .masked-img{
+    box-shadow: 0px 0px 60em 10em #000;
+}
+
+
+.section-03 img:hover{
+    scale: 0.97;
+    transition: all 1s linear;
+}
+
+.section-04 img:hover{
+    scale: 0.97;
+    transition: all 1s linear;
+}
