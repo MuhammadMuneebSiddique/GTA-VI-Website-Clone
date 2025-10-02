@@ -1,18 +1,18 @@
 @import "tailwindcss";
 
 @font-face {
-    font-family: font-1;
-    src: url("Fonts/7c47f8730b74dd15-s.p.woff");
+    font-family: "font-1";
+    src: url("/Fonts/7c47f8730b74dd15-s.p.woff");
 }
 
 @font-face {
-    font-family: font-2;
-    src: url("Fonts/1927f68609cd9595-s.p.woff");
+    font-family: "font-2";
+    src: url("/Fonts/1927f68609cd9595-s.p.woff");
 }
 
 @theme{
-    --font-font_1: font-1;
-    --font-font_2: font-2;
+    --font-font_1: "font-1";
+    --font-font_2: "font-2";
     --breakpoint-mobile: 470px;
     --color-primary: #FFB0C4;
     --color-bg: #1A1725;
@@ -27,7 +27,7 @@ html,body{
 }
 
 .masked-img{
-    mask-image: Url("Images/VIstack.bc737d6e.svg");
+    mask-image: Url("/Images/VIstack.bc737d6e.svg");
     -webkit-mask-position-x: 50%;
     -webkit-mask-position-y: 30%;
     mask-repeat: no-repeat;

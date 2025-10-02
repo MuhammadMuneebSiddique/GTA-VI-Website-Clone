@@ -80,7 +80,7 @@ export const Section01 = () => {
     return (
     <div className='section-01 text-[3vw] mobile:text-[2vw] sm:text-[1.7vw] md:text-[1.2vw] lg:text-[1vw] overflow-hidden bg-black h-screen relative z-10 w-full'>
         <div className='masked-img relative z-20 w-full h-full bg-white'>
-            <img className='w-[120vw] h-[120vh] object-cover' src="Images/heroKeyArt (1).webp" alt="image" />
+            <img className='w-[120vw] h-[120vh] object-cover' src="/Images/heroKeyArt (1).webp" alt="image" />
             <img className='gta-img h-[130vh] opacity-90 object-cover absolute top-[61%] left-[49.5%] -translate-x-[50%] -translate-y-[50%]' src="Images/heroKeyArt.webp" alt="image" />
         </div>
         <div className='gta-date-container absolute top-[23vh] left-0 w-full h-full flex-center justify-start flex-col z-10'>
